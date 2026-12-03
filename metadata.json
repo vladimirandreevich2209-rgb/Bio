@@ -1,0 +1,6 @@
+{
+  "name": "Bio-Guard",
+  "description": "Первый в мире биомиметический щит для дома и природы. Премиальный цифровой продукт защиты от насекомых нового поколения.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

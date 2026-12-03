@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-neon: #deff9a;
+  --color-brand-neon-hover: #cbfa69;
+  --color-brand-dark: #050505;
+  --color-brand-card: #0d0e11;
+  --color-brand-gray: #1b1c22;
+  --color-brand-text-muted: #8e919e;
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050505;
+    color: #f3f4f6;
+  }
+  
+  /* Selection styling */
+  ::selection {
+    background-color: #deff9a;
+    color: #050505;
+  }
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b1c22;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #deff9a;
+}
+
+/* Glow effects */
+.glow-neon {
+  box-shadow: 0 0 15px rgba(222, 255, 154, 0.3);
+}
+
+.glow-neon-lg {
+  box-shadow: 0 0 35px rgba(222, 255, 154, 0.4);
+}
+
+.glow-neon-text {
+  text-shadow: 0 0 8px rgba(222, 255, 154, 0.6);
+}
+
+.neon-text {
+  color: #deff9a;
+  text-shadow: 0 0 15px rgba(222, 255, 154, 0.4);
+}
+
+.neon-btn {
+  background: #deff9a;
+  color: #000 !important;
+  box-shadow: 0 0 20px rgba(222, 255, 154, 0.5);
+  transition: all 0.3s ease;
+}
+
+.neon-btn:hover {
+  background: #cbfa69;
+  box-shadow: 0 0 30px rgba(222, 255, 154, 0.8);
+}
+
+.neon-border-glow {
+  border: 1px solid #deff9a;
+  box-shadow: inset 0 0 10px rgba(222, 255, 154, 0.2), 0 0 10px rgba(222, 255, 154, 0.2);
+}
+
+.stat-card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-neon {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(222, 255, 154, 0.25);
+}
+
+/* Custom animations and styling utilities */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(222, 255, 154, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(222, 255, 154, 0.65);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s infinite;
+}
+
+/* Radar ping wave effect */
+@keyframes radar-ping {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.animate-radar-ping {
+  animation: radar-ping 4s cubic-bezier(0.1, 0.8, 0.3, 1) infinite;
+}
+
+/* Grid overlay background */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(222, 255, 154, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(222, 255, 154, 0.02) 1px, transparent 1px);
+}
+
